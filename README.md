@@ -2,7 +2,9 @@
 
 Le site des vidéos de jeu de Maël et Marin (La Compagnie M&M). Saison 1 : LEGO Fortnite.
 
-Site statique (HTML/CSS/JS), sans build : on déploie le dossier tel quel sur Vercel.
+En ligne : https://mmgaming.vercel.app
+
+Site statique (HTML/CSS/JS), sans build. Chaque push sur `main` met le site à jour sur Vercel.
 
 ## Pages
 
